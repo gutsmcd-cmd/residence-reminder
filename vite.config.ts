@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/zairyu-reminder/',
-        name: '在留リマインダー',
-        short_name: '在留リマインダー',
+        name: 'Residence Reminder',
+        short_name: 'Residence',
         description:
           '在留期限までの日数をこの端末で確認。無料・広告なし・ログイン不要・オフライン対応。Residence-card date countdown on this device — free, no ads, no login, offline.',
         lang: 'ja',

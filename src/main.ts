@@ -60,7 +60,7 @@ function setLang(l: Lang) {
   state.lang = l;
   t = dicts[l];
   document.documentElement.lang = l;
-  document.title = t.app;
+  document.title = 'Residence Reminder';
   void persist();
   render();
 }
@@ -231,7 +231,7 @@ async function boot() {
   state = sanitize(await loadState(fresh()));
   t = dicts[state.lang];
   document.documentElement.lang = state.lang;
-  document.title = t.app;
+  document.title = 'Residence Reminder';
   render();
   window.addEventListener('pagehide', () => { void persist(); });
 }
