@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Residence Reminder',
         short_name: 'Residence',
         description:
-          '在留期限までの日数をこの端末で確認。無料・広告なし・ログイン不要・オフライン対応。Residence-card date countdown on this device — free, no ads, no login, offline.',
-        lang: 'ja',
+          'Residence-card date countdown on this device — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#1D4ED8',
         background_color: '#F4F7FC',
         display: 'standalone',

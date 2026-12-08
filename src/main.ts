@@ -21,7 +21,7 @@ function blank(): Person {
   return { id: uid(), name: '', expiry: '', stayEnd: '', procedure: '', procedureDate: '', note: '' };
 }
 function fresh(): State {
-  return { lang: 'ja', people: [] };
+  return { lang: 'en', people: [] };
 }
 function isProc(v: unknown): v is Proc {
   return v === '' || v === 'renew' || v === 'change';
@@ -38,7 +38,7 @@ function sanitize(s: State): State {
       note: typeof p.note === 'string' ? p.note : '',
     }))
     : [];
-  return { lang: s.lang === 'en' ? 'en' : 'ja', people };
+  return { lang: s.lang === 'ja' ? 'ja' : 'en', people };
 }
 
 let state = fresh();
