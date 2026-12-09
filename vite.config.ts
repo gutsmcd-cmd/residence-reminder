@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/zairyu-reminder/',
+        id: '/residence-reminder/',
         name: 'Residence Reminder',
         short_name: 'Residence',
         description:
